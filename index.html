@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubik's Cube Solver Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <h1>Rubik's Cube</h1>
+        <p>Scramble, solve, and track your time + move count.</p>
+      </header>
+
+      <section class="stats-card">
+        <div class="stat">
+          <span class="label">Time</span>
+          <span id="timeValue" class="value">00:00.00</span>
+        </div>
+        <div class="stat">
+          <span class="label">Moves</span>
+          <span id="movesValue" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Status</span>
+          <span id="statusValue" class="value">Ready</span>
+        </div>
+      </section>
+
+      <section class="cube-panel">
+        <div class="cube-views">
+          <div id="cubeNet" class="cube-net" aria-label="Rubik's cube net"></div>
+          <div class="scene-wrap">
+            <div id="cube3dScene" class="cube-3d-scene" aria-label="Rubik's cube 3D representation">
+              <div id="cube3d" class="cube-3d"></div>
+            </div>
+            <p class="hint">Drag the 3D cube to rotate the view.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="scrambleBtn" class="btn btn-primary">Randomize</button>
+        <button id="resetBtn" class="btn">Reset</button>
+      </section>
+
+      <section class="move-controls">
+        <h2>Moves</h2>
+        <div id="moveButtons" class="move-grid"></div>
+        <p class="hint">Tip: Use keyboard keys U D L R F B for clockwise, hold Shift for inverse.</p>
+      </section>
+
+      <section class="scramble-output">
+        <h2>Current Scramble</h2>
+        <p id="scrambleText">None</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
